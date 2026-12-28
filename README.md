@@ -32,5 +32,6 @@ Thanks to [@timburgan](https://github.com/timburgan) for the initial idea. This 
 
 ## License
 
-This template and the code in it is licensed under the [MIT License](https://github.com/marcizhu/readme-chess/LICENSE).  
+This template and its code are licensed under the [MIT License](LICENSE).
+
 If you use this on your own repositories, please add a link back to this repo :D
